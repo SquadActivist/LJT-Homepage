@@ -34,8 +34,8 @@ First-year PhD candidate at HKUST NLP Group. Research focuses on natural languag
 
 ## Publications
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**. First author: Junteng Liu. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. arXiv, 2025. GitHub code repository.
-2. **On the Perception Bottleneck of VLMs for Chart Understanding**. First author: Junteng Liu. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. arXiv, 2025. GitHub code repository: Vision4Chart.
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**. First author: Junteng Liu. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. Arxiv, 2025. GitHub code repository.
+2. **On the Perception Bottleneck of VLMs for Chart Understanding**. First author: Junteng Liu. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Arxiv, 2025. GitHub code repository: Vision4Chart.
 3. **On the Universal Truthfulness Hyperplane Inside LLMs**. First author: Junteng Liu. Co-authors: Shiqi Chen, Yu Cheng, Junxian He. EMNLP 2024. GitHub code repository: Universal_Truthfulness_Hyperplane.
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**. Co-author: Junteng Liu. Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He. ICML 2024.
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**. Co-author: Junteng Liu. Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He. NeurIPS 2023.
