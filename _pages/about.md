@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+{% include base_path %}
+
 <style>.author__avatar { display: none; }</style>
 
 Junteng Liu is a first-year Ph.D. candidate in the HKUST NLP Group. His Ph.D. supervisor is Professor Junxian He, who also advised him during his undergraduate studies at SJTU. His research focuses on natural language processing and machine learning.
@@ -59,7 +61,7 @@ Junteng Liu is a first-year Ph.D. candidate in the HKUST NLP Group. His Ph.D. su
 
    Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.
 
-The complete publication list is also available on the [Publications](/publications/) page and [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
+The complete publication list is also available on the [Publications]({{ base_path }}/publications/) page and [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
 ## Contact Information
 
